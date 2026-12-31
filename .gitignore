@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal settings, created on first run
+settings.json
+
+# Backups and exports of the lock database (locks_db.json itself is part of the repo)
+locks_db.*.json
+.locks_db_*.json
+gothic_locks_export*.json
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
